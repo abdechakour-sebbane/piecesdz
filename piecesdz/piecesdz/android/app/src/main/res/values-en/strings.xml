@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pièces DZ</string>
+    <string name="search_hint">Piston, oil filter, brake pads…</string>
+    <string name="all_wilayas">All of Algeria</string>
+    <string name="in_stock_only">In stock</string>
+    <string name="sort_relevance">Best match</string>
+    <string name="sort_price">Lowest price</string>
+    <string name="price_format">%1$s DA</string>
+    <string name="in_stock">In stock (%1$d)</string>
+    <string name="out_of_stock">Out of stock</string>
+    <string name="condition_new">New</string>
+    <string name="condition_used">Used</string>
+    <string name="condition_reconditioned">Reconditioned</string>
+    <string name="idle_hint">Type a part name to see where to find it.</string>
+    <string name="empty_title">No results</string>
+    <string name="empty_hint">Try another name, or remove the wilaya filter.</string>
+    <string name="error_title">Can\'t connect</string>
+    <string name="retry">Try again</string>
+    <string name="results_count">%1$d results</string>
+    <string name="fits">Fits: %1$s</string>
+    <string name="call">Call</string>
+    <string name="directions">Directions</string>
+    <string name="hours">Opening hours</string>
+    <string name="address">Address</string>
+    <string name="phone">Phone</string>
+    <string name="verified">Verified store</string>
+    <string name="back">Back</string>
+    <string name="clear">Clear</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قطع غيار DZ</string>
+    <string name="search_hint">مكبس، فلتر الزيت، وسائد الفرامل…</string>
+    <string name="all_wilayas">كل الجزائر</string>
+    <string name="in_stock_only">متوفر</string>
+    <string name="sort_relevance">الأنسب</string>
+    <string name="sort_price">الأرخص</string>
+    <string name="price_format">%1$s د.ج</string>
+    <string name="in_stock">متوفر (%1$d)</string>
+    <string name="out_of_stock">غير متوفر</string>
+    <string name="condition_new">جديد</string>
+    <string name="condition_used">مستعمل</string>
+    <string name="condition_reconditioned">مجدَّد</string>
+    <string name="idle_hint">اكتب اسم القطعة لتعرف أين تجدها.</string>
+    <string name="empty_title">لا توجد نتائج</string>
+    <string name="empty_hint">جرّب اسماً آخر أو أزل تصفية الولاية.</string>
+    <string name="error_title">تعذّر الاتصال</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="results_count">%1$d نتيجة</string>
+    <string name="fits">يناسب: %1$s</string>
+    <string name="call">اتصال</string>
+    <string name="directions">الاتجاهات</string>
+    <string name="hours">ساعات العمل</string>
+    <string name="address">العنوان</string>
+    <string name="phone">الهاتف</string>
+    <string name="verified">متجر موثّق</string>
+    <string name="back">رجوع</string>
+    <string name="clear">مسح</string>
+</resources>

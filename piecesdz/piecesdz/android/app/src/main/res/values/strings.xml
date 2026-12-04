@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French is the default language. Arabic is in values-ar, English in values-en. -->
+<resources>
+    <string name="app_name">Pièces DZ</string>
+    <string name="search_hint">Piston, filtre à huile, plaquettes…</string>
+    <string name="all_wilayas">Toute l\'Algérie</string>
+    <string name="in_stock_only">En stock</string>
+    <string name="sort_relevance">Pertinence</string>
+    <string name="sort_price">Prix croissant</string>
+    <string name="price_format">%1$s DA</string>
+    <string name="in_stock">En stock (%1$d)</string>
+    <string name="out_of_stock">Rupture de stock</string>
+    <string name="condition_new">Neuf</string>
+    <string name="condition_used">Occasion</string>
+    <string name="condition_reconditioned">Reconditionné</string>
+    <string name="idle_hint">Tapez le nom d\'une pièce pour voir où la trouver.</string>
+    <string name="empty_title">Aucun résultat</string>
+    <string name="empty_hint">Essayez un autre nom ou retirez le filtre de wilaya.</string>
+    <string name="error_title">Connexion impossible</string>
+    <string name="retry">Réessayer</string>
+    <string name="results_count">%1$d résultats</string>
+    <string name="fits">Compatible : %1$s</string>
+    <string name="call">Appeler</string>
+    <string name="directions">Itinéraire</string>
+    <string name="hours">Horaires</string>
+    <string name="address">Adresse</string>
+    <string name="phone">Téléphone</string>
+    <string name="verified">Magasin vérifié</string>
+    <string name="back">Retour</string>
+    <string name="clear">Effacer</string>
+</resources>

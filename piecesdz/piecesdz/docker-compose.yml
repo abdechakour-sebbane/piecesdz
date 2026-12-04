@@ -1,0 +1,11 @@
+services:
+  api:
+    build: ./backend
+    ports: ["3000:3000"]
+    environment:
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?set ADMIN_TOKEN in a .env file}
+      SEED_DEMO: "true"   # set to "false" once real stores are connected
+    volumes: ["piecesdz-data:/data"]
+    restart: unless-stopped
+volumes:
+  piecesdz-data:
